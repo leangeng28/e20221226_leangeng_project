@@ -4,7 +4,7 @@ __pycache__/
 *.pyc
 .venv/
 venv/
-.env
+# .env
 
 # VS Code
 .vscode/
