@@ -1,0 +1,16 @@
+name: nasysEng
+
+services:
+  express:
+    build: 
+      context: .
+      dockerfile: express/Dockerfile
+    ports:
+      - "3000:3000"
+  
+  fastapi:
+    build:
+      context: .
+      dockerfile: fastapi/Dockerfile
+    ports:
+      - "8000:8000"
